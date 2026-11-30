@@ -1,0 +1,15 @@
+[project]
+name = "gsafeguard-learning-lab"
+version = "0.1.0"
+description = "Learning-first G-Safeguard reimplementation"
+requires-python = ">=3.12"
+dependencies = [
+    "torch>=2.15,<3",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["gsafeguard_mine*"]
