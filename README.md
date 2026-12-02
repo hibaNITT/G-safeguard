@@ -213,6 +213,23 @@ Some PyTorch environments may print a NumPy initialization warning. That
 warning is from PyTorch not finding NumPy and does not prevent these tests
 from running; NumPy is not required by the project.
 
+## Draw the graph and pruning illustration
+
+The optional visualization demo uses Matplotlib and NetworkX, included in the
+project dependencies. Run it from the repository root:
+
+```sh
+.venv/bin/python -m demos.visualize_scenario
+```
+
+The demo generates a deterministic synthetic scenario, builds its utterance
+graph, and draws the original and a second graph with the ground-truth attacked
+agent's outgoing edges removed. The second graph is explicitly an
+illustration—not a detector result—and does not run model inference. By
+default, it saves `gsafeguard_mine/tests/graph-pruning-demo.png`; use
+`--output` to choose another path, `--topology` to choose `chain`, `tree`,
+`star`, `random`, or `complete`, or `--seed` to change the generated example.
+
 ## How the code fits together
 
 | Module | Purpose |

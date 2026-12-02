@@ -4,6 +4,8 @@ version = "0.1.0"
 description = "Learning-first G-Safeguard reimplementation"
 requires-python = ">=3.12"
 dependencies = [
+    "matplotlib>=3.8,<4",
+    "networkx>=3.2,<4",
     "torch>=2.15,<3",
 ]
 
